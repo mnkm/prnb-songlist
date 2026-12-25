@@ -39,6 +39,7 @@ HTML・CSS・JavaScript だけで作っており、ビルドツールは使い�
 .
 ├── index.html      # ページ本体と絞り込みの画面
 ├── css/style.css   # スタイル(ライト・ダークのテーマ)
+├── js/theme-init.js  # 画面を描く前にライト・ダークのテーマを決める
 ├── js/script.js    # 絞り込み、DataTables の操作、データの取得
 ├── js/song-history.js  # 歌枠での記録の突き合わせ(画面とテストで共有)
 ├── js/song-aliases.js  # セトリの書き方とシートの曲名の対応表(手で直す)
